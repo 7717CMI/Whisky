@@ -1,0 +1,19 @@
+{
+  "Global": {
+    "By Type": {},
+    "By Price Range": {},
+    "By Distribution Channel": {
+      "On-trade": {
+        "Restaurants & Bars": {},
+        "Clubs & Lounge": {},
+        "Others": {}
+      },
+      "Off-trade": {
+        "Supermarkets/Hypermarkets": {},
+        "Specialty Liquor Store": {},
+        "Others": {}
+      }
+    },
+    "By Region": {}
+  }
+}
